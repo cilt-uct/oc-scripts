@@ -319,6 +319,7 @@
     <sec:intercept-url pattern="/usertracking/actions.*" method="GET" access="ROLE_ADMIN" />
     <sec:intercept-url pattern="/usertracking/report.*" method="GET" access="ROLE_ADMIN" />
     <sec:intercept-url pattern="/usertracking/detailenabled" method="GET" access="ROLE_ANONYMOUS" />
+    <sec:intercept-url pattern="/usertracking/**" method="GET" access="ROLE_ANONYMOUS" />
     <sec:intercept-url pattern="/usertracking/**" method="PUT" access="ROLE_ANONYMOUS" />
     <!-- The `/static` route is separately protected, see `StaticResoruceServlet` -->
     <sec:intercept-url pattern="/static/**" method="GET" access="ROLE_ANONYMOUS" />
